@@ -1,0 +1,99 @@
+# Created by https://www.toptal.com/developers/gitignore/api/sublimetext
+
+# Edit at https://www.toptal.com/developers/gitignore?templates=sublimetext
+
+### SublimeText
+
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+
+# *.sublime-project
+
+sftp-config.json
+sftp-config-alt*.json
+
+Package Control.last-run
+Package Control.ca-list
+Package Control.ca-bundle
+Package Control.system-ca-bundle
+Package Control.cache/
+Package Control.ca-certs/
+Package Control.merged-ca-bundle
+Package Control.user-ca-bundle
+oscrypto-ca-bundle.crt
+bh_unicode_properties.cache
+
+GitHub.sublime-settings
+
+### Java
+
+# Compilados
+
+*.class
+
+# Logs
+
+*.log
+
+# Arquivos temporários
+
+*.tmp
+*.temp
+
+### JDBC / Banco de Dados
+
+# Banco SQLite
+
+*.db
+*.sqlite
+*.sqlite3
+
+### Dependências
+
+# JARs (se NÃO estiver usando Maven/Gradle)
+
+*.jar
+
+### Build
+
+/bin/
+/build/
+/out/
+/target/
+
+### IDEs
+
+# IntelliJ
+
+.idea/
+*.iml
+
+# VS Code
+
+.vscode/
+
+# Eclipse
+
+.project
+.classpath
+.settings/
+
+### Sistema Operacional
+
+# Windows
+
+Thumbs.db
+
+# Mac
+
+.DS_Store
+
+### Configurações sensíveis
+
+.env
+config.properties
+application.properties
+
+# End of https://www.toptal.com/developers/gitignore/api/sublimetext
