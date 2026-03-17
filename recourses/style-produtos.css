@@ -1,0 +1,39 @@
+.root {
+	-fx-background-color: #D2D6D6;
+}
+
+.label {
+	-fx-font-size: 14px;
+	-fx-text-fill: black;
+	-fx-font-weight: bold;
+
+}
+
+.text-field {
+	-fx-background-color: white;
+	-fx-border-color: lightgray;
+
+}
+
+*.button {
+	-fx-background-color: black;
+	-fx-text-fill: white;
+	-fx-font-size: 14px;
+	-fx-cursor: hand;
+}
+
+.button:hover {
+	-fx-background-color: linear-gradient(to bottom, lightskyblue, deepskyblue);
+
+}
+
+.table-view {
+	-fx-background-color: white;
+	-fx-border-color: lightgray;
+	
+}
+
+.table-cell {
+	-fx-padding: 10px;
+	-fx-border-color: lightgray;
+}
